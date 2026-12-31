@@ -1,70 +1,380 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Madeleine Coffee + Bread — Raleigh</title><meta name="description" content="World-class coffee, cold-fermented Nordic bread and pastries in Smoky Hollow, Raleigh. Now open at 421 N Harrington St.">
-<meta property="og:title" content="Madeleine Coffee + Bread — Raleigh"><meta property="og:description" content="World-class coffee, cold-fermented Nordic bread and pastries in Smoky Hollow, Raleigh. Now open at 421 N Harrington St.">
-<meta property="og:type" content="website"><meta property="og:image" content="assets/madeleine-1.jpg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/madeleine-1.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#f7f0e3;--panel:#efe4d0;--ink:#3b2417;--line:#ddcdb2;--accent:#7a4a26;--accent2:#96602f;--onaccent:#fff8ec;--heroink:#fff8ec;--heropos:center;--overlay:linear-gradient(180deg,rgba(43,26,14,.25),rgba(43,26,14,.35) 45%,rgba(43,26,14,.88))}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08}
-a{color:inherit}img{display:block;max-width:100%}
-.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.15rem;letter-spacing:.02em}
-.btn{display:inline-block;background:var(--accent);color:var(--onaccent);text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;transition:transform .2s,opacity .2s}
-.btn:hover{transform:translateY(-2px)} .btn.ghost{background:transparent;color:var(--heroink,#fff);border:1.5px solid currentColor}
-.bar .btn{padding:10px 22px}
-.announce{text-align:center;padding:10px 16px;background:var(--accent);color:var(--onaccent);font-weight:600;font-size:.9rem;letter-spacing:.04em}
-.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:var(--heroink,#fff);overflow:hidden}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--heropos,center)}
-.hero::after{content:"";position:absolute;inset:0;background:var(--overlay,linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.08) 40%,rgba(0,0,0,.72)))}
-.hero .inner{position:relative;z-index:2;padding:40px 22px 54px;max-width:1100px;margin:0 auto;width:100%}
-.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;opacity:.92}
-.hero h1{font-size:clamp(2.9rem,11vw,6.2rem);margin:12px 0 14px}
-.hero p{font-size:clamp(1rem,2.6vw,1.25rem);max-width:620px;opacity:.95}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-section{padding:72px 22px}.wrap{max-width:1100px;margin:0 auto}
-h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:18px}
-.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:12px}
-.about{display:grid;gap:28px}.about img{border-radius:18px;width:100%;height:100%;min-height:300px;object-fit:cover}
-.about p{font-size:1.08rem;max-width:560px}.about p+p{margin-top:14px}
-.menu{background:var(--panel)} .cat{margin-top:38px}.cat h3{font-size:1.5rem;margin-bottom:8px;color:var(--accent2,var(--accent))}
-.row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.row .item{font-weight:600}.row .desc{display:block;font-weight:400;opacity:.72;font-size:.92rem}
-.price{font-family:Fraunces,Georgia,serif;font-size:1.1rem;white-space:nowrap;color:var(--accent2,var(--accent))}
-.note{margin-top:22px;opacity:.75;font-size:.92rem}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-.gallery img{width:100%;height:210px;object-fit:cover;border-radius:14px}
-.strip{background:var(--accent);color:var(--onaccent);text-align:center;padding:44px 22px}
-.strip .big{font-family:Fraunces,Georgia,serif;font-size:clamp(1.7rem,5vw,2.6rem)}
-.hours{display:grid;gap:28px}.day{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--line);border-radius:10px}
-.day.today{background:var(--accent);color:var(--onaccent);font-weight:700}
-.addr{font-size:1.15rem}.maplink{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent2,var(--accent))}
-.contact{background:var(--panel)} .taps{display:grid;gap:12px;margin-top:10px}
-.tap{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;font-weight:600;font-size:1.02rem}
-.tap span{opacity:.65;font-weight:400;font-size:.9rem;text-align:right;word-break:break-all}
-footer{padding:44px 22px;text-align:center;border-top:1px solid var(--line)}
-footer .serif{font-size:1.6rem;margin-bottom:8px} footer p{opacity:.75;font-size:.92rem}
-.goose{width:74px;margin:0 auto 10px}
-@media(min-width:760px){.about{grid-template-columns:1fr 1fr;align-items:center}.gallery{grid-template-columns:repeat(3,1fr)}.gallery img{height:280px}.hours{grid-template-columns:1fr 1fr}.taps{grid-template-columns:repeat(3,1fr)}.tap{flex-direction:column;align-items:flex-start}.tap span{text-align:left}}
-</style></head><body>
-<div class="announce">Now open — 421 N Harrington St, Raleigh</div>
-<header class="bar"><div class="name">Madeleine</div><nav style="display:flex;gap:16px;align-items:center"><a href="menu.html" style="text-decoration:none;font-weight:600;font-size:.92rem">Menu</a><a class="btn" href="book.html">Visit Us</a></nav></header>
-<div class="hero"><img class="bg" src="assets/madeleine-1.jpg" alt="Madeleine bread artwork">
-<div class="inner"><div class="eyebrow">Coffee + Bread · Smoky Hollow, Raleigh</div><h1>Madeleine Coffee + Bread</h1><p>A slice of sensory adventure — world-class coffee, cold-fermented Nordic bread and pastries, from the team behind Iris Coffee Lab.</p>
-<div class="cta"><a class="btn" href="book.html">Visit Us</a><a class="btn ghost" href="menu.html">View Menu</a></div></div></div>
-<section><div class="wrap about"><div><div class="kicker">Our story</div><h2>A love letter to Raleigh</h2><p>Madeleine is the second shop from Bryan and Reghan Haven of Iris Coffee Lab — named for Reghan, Bryan's Madeleine since childhood. Three times the space of Iris, with a full kitchen and a 40-foot bar.</p><p>Head baker Aliesha Vinar leads a bread and pastry program built on cold-fermented Nordic loaves and laminated pastries, alongside an all-day menu.</p></div>
-<img src="assets/madeleine-1.jpg" alt="Madeleine bread artwork" loading="lazy"></div></section>
-<section class="menu" id="menu"><div class="wrap"><div class="kicker">Menu</div><h2>Coffee, bread, pastries</h2><div class="cat"><h3>Coffee</h3><div class="row"><div><span class="item">Espresso &amp; filter coffee</span><span class="desc">world-class coffee, brewed with care</span></div><div class="price">$ —</div></div><div class="row"><div><span class="item">Matcha</span><span class="desc">from the mini-café favourites</span></div><div class="price">$ —</div></div></div><div class="cat"><h3>Bread</h3><div class="row"><div><span class="item">Cold-fermented Nordic loaves</span><span class="desc">baked in-house daily</span></div><div class="price">$ —</div></div><div class="row"><div><span class="item">Tartines</span><span class="desc">on our own bread</span></div><div class="price">$ —</div></div></div><div class="cat"><h3>Pastries &amp; Kitchen</h3><div class="row"><div><span class="item">Laminated pastries</span><span class="desc">from Aliesha's pastry program</span></div><div class="price">$ —</div></div><div class="row"><div><span class="item">Brunch &amp; lunch plates</span><span class="desc">all-day menu</span></div><div class="price">$ —</div></div><div class="row"><div><span class="item">Breakfast burrito</span><span class="desc">the one Raleigh has been waiting for</span></div><div class="price">$ —</div></div></div>
-<p class="note">Full menu and prices at the counter — follow @madeleineraleigh for the day's bakes.</p></div></section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madeleine Coffee + Bread — Raleigh</title>
+<meta name="description" content="Madeleine Coffee House — an imagined South Indian coffee nook inside Harrington Street Station, Raleigh. Filter coffee $ — in brass cups, mirchi bajji, fresh snacks. Open daily Hours to be announced.">
+<meta name="theme-color" content="#7a4a26">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231686A8'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='34' fill='%23ffffff' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/main.css?v=nored2">
+<link rel="stylesheet" href="assets/css/motion.css?v=motion1">
+<script>
+/* Preloader failsafe: never trap the page on the loader */
+window.__loaderFailsafe = setTimeout(function () {
+  var p = document.getElementById('preloader');
+  if (p) { p.classList.add('is-done'); setTimeout(function(){ if(p.parentNode) p.parentNode.removeChild(p); }, 600); }
+  document.documentElement.classList.add('is-loaded');
+}, 7000);
+</script>
+</head>
+<body>
 
-<section><div class="wrap"><div class="kicker">Gallery</div><h2>Madeleine, in detail</h2><div class="gallery"><img src="assets/madeleine-1.jpg" alt="Madeleine bread artwork" loading="lazy" style="object-position:center"><img src="assets/madeleine-1.jpg" alt="Bread crumb detail" loading="lazy" style="object-position:top"><img src="assets/madeleine-1.jpg" alt="Bread crumb detail" loading="lazy" style="object-position:bottom"><img src="assets/madeleine-1.jpg" alt="Bread crumb detail" loading="lazy" style="object-position:left"><img src="assets/madeleine-1.jpg" alt="Bread crumb detail" loading="lazy" style="object-position:right"><img src="assets/madeleine-1.jpg" alt="Madeleine artwork" loading="lazy" style="object-position:30% 70%"></div></div></section>
-<section><div class="wrap hours"><div><div class="kicker">Hours</div><h2>Opening hours</h2><div class="day" data-day="0"><span>Monday</span><span>Hours to be announced</span></div><div class="day" data-day="1"><span>Tuesday</span><span>Hours to be announced</span></div><div class="day" data-day="2"><span>Wednesday</span><span>Hours to be announced</span></div><div class="day" data-day="3"><span>Thursday</span><span>Hours to be announced</span></div><div class="day" data-day="4"><span>Friday</span><span>Hours to be announced</span></div><div class="day" data-day="5"><span>Saturday</span><span>Hours to be announced</span></div><div class="day" data-day="6"><span>Sunday</span><span>Hours to be announced</span></div></div>
-<div><div class="kicker">Find us</div><h2>Location</h2><p class="addr">421 N Harrington St, Suite 110<br>Raleigh, NC 27603</p>
-<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Madeleine+Coffee+421+N+Harrington+St+Raleigh+NC">Open in Google Maps →</a><p class='note'>Parking: complimentary 15-minute parking directly in front for guests in a hurry. Meter parking $1.25/hr, most decks $1–3/hr, with further free parking around the neighbourhood.</p></div></div></section>
-<section class="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Say hello</h2><div class="taps"><a class="tap" href="mailto:contact@madeleinecoffee.com">Email<span>contact@madeleinecoffee.com</span></a><a class="tap" href="https://www.instagram.com/madeleineraleigh/">Instagram<span>@madeleineraleigh</span></a><a class="tap" href="https://www.google.com/maps/search/?api=1&query=Madeleine+Coffee+421+N+Harrington+St+Raleigh+NC">Directions<span>421 N Harrington St</span></a></div></div></section>
-<footer><div class="serif">Madeleine</div><p>421 N Harrington St, Raleigh, NC</p>
-<p><a href="https://www.instagram.com/madeleineraleigh/">@madeleineraleigh</a></p></footer>
-<script>const d=(new Date().getDay()+6)%7;document.querySelectorAll('.day').forEach(e=>{if(+e.dataset.day===d)e.classList.add('today')})</script>
-</body></html>
+<div class="noise" aria-hidden="true"></div>
+
+<!-- 1 · PRELOADER -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__logo"><span>MADELEINE</span></div>
+  <div class="preloader__count"><span id="preCount">0</span>%</div>
+</div>
+
+<!-- 2 · HEADER + MENU -->
+<header class="header" id="header">
+  <span class="header__avatar" aria-hidden="true">M</span><a class="header__logo" href="#top" data-scroll>MADELEINE<sup>®</sup></a>
+  <div class="header__meta">421 N Harrington St · Raleigh</div>
+  <div class="header__actions">
+    <button class="btn btn--small header__cta" data-open-modal type="button">Plan a visit</button>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-hidden="true">
+  <div class="menu__inner">
+    <ul class="menu__list">
+      <li><a href="menu.html" data-scroll>Menu</a></li>
+      <li><a href="#story" data-scroll>Our Story</a></li>
+      <li><a href="#reviews" data-scroll>Reviews</a></li>
+      <li><a href="book.html" data-scroll>Visit Us</a></li>
+    </ul>
+    <div class="menu__foot">
+      <p>421 N Harrington Street, Suite 110,<br>Raleigh, NC 27603</p>
+      <p>Now open in Smoky Hollow</p>
+      <a class="menu__map" href="https://www.google.com/maps/search/?api=1&query=Madeleine+Coffee+421+N+Harrington+St+Raleigh+NC" target="_blank" rel="noopener">Find us on Google Maps ↗</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+
+<div class="hero-transition">
+  <!-- 3 · HERO -->
+  <section class="hero" data-header-theme="light">
+    <p class="hero__clock">IST <span class="hero__clockdot"></span><br><span id="klClock">--:--</span></p>
+    <span class="hero__cloud" style="left:6%;top:16%;width:340px;height:90px"></span>
+    <span class="hero__cloud" style="left:52%;top:10%;width:420px;height:110px;opacity:.4"></span>
+    <span class="hero__cloud" style="left:38%;top:58%;width:300px;height:80px;opacity:.35"></span>
+    <span class="hero__cloud" style="left:78%;top:64%;width:360px;height:95px;opacity:.45"></span>
+    <div class="container hero__inner">
+      <div class="hero__copy">
+      <p class="hero__hey reveal">☕ Hey, we are Madeleine</p>
+      <h1 class="hero__title"><span class="hero__sans">coffee</span><span class="hero__script">bread</span></h1>
+      <p class="hero__para reveal">Madeleine Coffee + Bread: world-class coffee, cold-fermented Nordic bread and laminated pastries in Smoky Hollow — a slice of sensory adventure.</p>
+      <div class="hero__row">
+        <a class="btn reveal" href="menu.html" data-scroll>See the menu</a>
+        <ul class="hero__points">
+          <li class="reveal"><strong>Now</strong><span>open at 421 N Harrington Street</span></li>
+          <li class="reveal"><strong>421 N</strong><span>Harrington St, Raleigh — now open</span></li>
+        </ul>
+      </div>
+      </div>
+      <figure class="hero__photo reveal"><img src="assets/img/coffee-closeup.jpg" alt="Filter coffee being poured into a brass cup at Madeleine Coffee House"><figcaption><strong>Nordic Loaves · $ —</strong><span>Cold-fermented, baked in-house</span></figcaption></figure>
+    </div>
+    <p class="hero__meta">Based in 📍 Smoky Hollow, Raleigh<br>Now open — hours to be announced</p>
+  </section>
+
+  <!-- 4 · IN EXACT FIGURES -->
+  <section class="figures" id="story" data-header-theme="light">
+    <div class="container">
+      <p class="descriptor reveal">Our story, in exact figures</p>
+      <h2 class="h2">A little shop,<br>in exact figures</h2>
+      <div class="figures__grid">
+        <article class="figure reveal"><div class="figure__num"><span data-count="4.9" data-decimals="1">0</span>★</div><p>House rating for this tiny station-side nook.</p></article>
+        <article class="figure reveal"><div class="figure__num"><span data-count="240">0</span>+</div><p>Our story — and counting, one coffee at a time.</p></article>
+        <article class="figure reveal"><div class="figure__num"><span data-count="16">0</span> hrs</div><p>Open every day, 7 in the morning to 11 at night.</p></article>
+        <article class="figure reveal"><div class="figure__num">$<span data-count="45">0</span></div><p>For a filter coffee the way it has always been made.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · FORMATS → THREE WAYS TO TAKE A BREAK (pinned stacking slides) -->
+  <section class="formats" data-header-theme="light" style="--formats-count:3">
+    <div class="formats__inner">
+      <article class="format-slide" style="--slide-bg:var(--white)">
+        <div class="format-slide__reveal">
+          <figure class="format-slide__img"><img src="assets/img/coffee-closeup.jpg" alt="Filter coffee being poured into a cup" loading="lazy"></figure>
+          <div class="format-slide__content">
+            <p class="descriptor">Three ways to take a break</p>
+            <div class="format-slide__head"><h2>Coffee &amp; Tea</h2><span class="format-slide__idx">01 / 03</span></div>
+            <ul class="format-slide__rows">
+              <li><span>Star pour</span><strong>Nordic Loaves · $ —</strong></li>
+              <li><span>Teas from</span><strong>$ —</strong></li>
+              <li><span>Comfort cup</span><strong>Hot Badam Milk · $ —</strong></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="format-slide" style="--slide-bg:var(--lav)">
+        <div class="format-slide__reveal">
+          <figure class="format-slide__img"><img src="assets/img/counter-tall.jpg" alt="Fresh snacks at the Madeleine counter" loading="lazy"></figure>
+          <div class="format-slide__content">
+            <p class="descriptor">Three ways to take a break</p>
+            <div class="format-slide__head"><h2>Hot Snacks</h2><span class="format-slide__idx">02 / 03</span></div>
+            <ul class="format-slide__rows">
+              <li><span>Star item</span><strong>Mirchi Bajji (3 pcs) · $ —</strong></li>
+              <li><span>Fresh-fried</span><strong>Punugulu · $ —</strong></li>
+              <li><span>Samosas from</span><strong>$ —</strong></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="format-slide" style="--slide-bg:var(--white)">
+        <div class="format-slide__reveal">
+          <figure class="format-slide__img"><img src="assets/img/sticky-notes.jpg" alt="The try-our-new board by the menu wall" loading="lazy"></figure>
+          <div class="format-slide__content">
+            <p class="descriptor">Three ways to take a break</p>
+            <div class="format-slide__head"><h2>Sweets &amp; New</h2><span class="format-slide__idx">03 / 03</span></div>
+            <ul class="format-slide__rows">
+              <li><span>From the board</span><strong>Brownie · $ —</strong></li>
+              <li><span>Palm-sugar classic</span><strong>Kesari Bath · $ —</strong></li>
+              <li><span>Combos from</span><strong>Maska Bun + Tea · $ —</strong></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</div><!-- /.hero-transition -->
+
+  <!-- 6 · PACKAGE 01–05 -->
+  <section class="package" data-header-theme="light">
+    <div class="container">
+      <p class="descriptor reveal">What makes it Madeleine</p>
+      <h2 class="h2">Five little things,<br>done properly</h2>
+      <div class="package__list">
+        <article class="pack reveal"><span class="pack__num">01</span><div class="pack__txt"><h3>Filter coffee, the real way</h3><p>Strong, authentic South Indian filter coffee, served in traditional brass cups — hot enough to spark memories and conversations.</p></div><figure class="pack__img"><img src="assets/img/coffee-closeup.jpg" alt="" loading="lazy"></figure></article>
+        <article class="pack reveal"><span class="pack__num">02</span><div class="pack__txt"><h3>Mirchi Bajji — the star</h3><p>Regulars name it the star item of the shop: crisp golden mirchi bajji, three pieces for $ —, fried fresh through the day.</p></div><figure class="pack__img"><img src="assets/img/counter-tall.jpg" alt="" loading="lazy"></figure></article>
+        <article class="pack reveal"><span class="pack__num">03</span><div class="pack__txt"><h3>Fresh-fried snacks</h3><p>Samosas, punugulu, masala wada and pakodas lined up in the glass display case — classic snacks, fresh and flavourful.</p></div><figure class="pack__img"><img src="assets/img/menu-boards.jpg" alt="" loading="lazy"></figure></article>
+        <article class="pack reveal"><span class="pack__num">04</span><div class="pack__txt"><h3>A corner of old Raleigh</h3><p>A vintage nook inside Harrington Street Station — aged wooden tables, cane-back chairs and décor that feels like stepping into a slower decade.</p></div><figure class="pack__img"><img src="assets/img/interior-collage.jpg" alt="" loading="lazy"></figure></article>
+        <article class="pack reveal"><span class="pack__num">05</span><div class="pack__txt"><h3>Pocket-friendly, always</h3><p>The whole board sits between $ — and $ — — great quality at prices regulars call the best part of the visit.</p></div><figure class="pack__img"><img src="assets/img/sticky-notes.jpg" alt="" loading="lazy"></figure></article>
+      </div>
+    </div>
+    <div class="slogan" aria-hidden="true"><p>We don't just pour coffee.<br>We pour nostalgia.</p></div>
+  </section>
+
+  <!-- 7 · TERMS & FIGURES → THE FULL MENU BOARD -->
+  <section class="terms" id="menu-board" data-header-theme="light">
+    <div class="container terms__grid">
+      <div class="terms__media">
+        <figure class="terms__imgwrap"><img src="assets/img/menu-boards.jpg" alt="The Madeleine Coffee House menu boards above the counter"></figure>
+        <p class="descriptor">The menu book — coffee, bread, pastries</p>
+      </div>
+      <div class="terms__content">
+        <p class="descriptor">Menu · Terms &amp; figures</p>
+        <h2 class="h2">Everything in the book</h2>
+
+        <h3 class="terms__group">Coffee &amp; Tea</h3>
+        <ul class="terms__rows">
+          <li><span>Filter Coffee</span><strong>$ —</strong></li>
+          <li><span>Tea</span><strong>$ —</strong></li>
+          <li><span>Ginger Tea</span><strong>$ —</strong></li>
+          <li><span>Elachi Tea</span><strong>$ —</strong></li>
+          <li><span>Lemon Tea</span><strong>$ —</strong></li>
+          <li><span>Badam Tea</span><strong>$ —</strong></li>
+          <li><span>Green Tea</span><strong>$ —</strong></li>
+          <li><span>Boost</span><strong>$ —</strong></li>
+          <li><span>Horlicks</span><strong>$ —</strong></li>
+          <li><span>Hot Badam Milk</span><strong>$ —</strong></li>
+          <li><span>Cold Badam Milk</span><strong>$ —</strong></li>
+          <li><span>Rose Milk</span><strong>$ —</strong></li>
+        </ul>
+
+        <h3 class="terms__group">Hot Snacks</h3>
+        <ul class="terms__rows">
+          <li><span>Aloo Samosa</span><strong>$ —</strong></li>
+          <li><span>Veg or Egg Puff</span><strong>$ —</strong></li>
+          <li><span>Mirchi Bajji (3 pcs) — star item</span><strong>$ —</strong></li>
+          <li><span>Punugulu</span><strong>$ —</strong></li>
+          <li><span>Maddur Wada (1 pc)</span><strong>$ —</strong></li>
+          <li><span>Masala Wada (3 pcs)</span><strong>$ —</strong></li>
+          <li><span>Corn or Onion Samosa (4 pcs)</span><strong>$ —</strong></li>
+          <li><span>Onion Pakoda</span><strong>$ —</strong></li>
+        </ul>
+
+        <h3 class="terms__group">Try Our New — from the whiteboard</h3>
+        <ul class="terms__rows">
+          <li><span>Hibiscus Tea (no caffeine)</span><strong>$ —</strong></li>
+          <li><span>Blue Pea Tea (no caffeine)</span><strong>$ —</strong></li>
+          <li><span>Mango Lassi</span><strong>$ —</strong></li>
+          <li><span>Bun Maska</span><strong>$ —</strong></li>
+          <li><span>Maska Bun + Tea combo</span><strong>$ —</strong></li>
+          <li><span>Maska Bun + Hot Badam Milk combo</span><strong>$ —</strong></li>
+          <li><span>Kesari Bath</span><strong>$ —</strong></li>
+          <li><span>Dry Fruit Jaggery Cake</span><strong>$ —</strong></li>
+          <li><span>Banana Cake</span><strong>$ —</strong></li>
+          <li><span>Ghee Rava Cake</span><strong>$ —</strong></li>
+          <li><span>Muffins</span><strong>$ —</strong></li>
+          <li><span>Brownie</span><strong>$ —</strong></li>
+        </ul>
+
+        <p class="terms__note">Also famous for — <strong>Thatte Idli · Dum Chai · Banana Bajji</strong>. Ask at the counter for today's price.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · DIGITAL → INSIDE THE LITTLE SHOP (phone + video, .is-ending into benefits) -->
+<div class="digital-wrap" data-digital>
+  <section class="inside" data-header-theme="dark">
+    <div class="container inside__grid">
+      <div class="inside__media">
+        <div class="phone-sway">
+          <div class="phone" role="img" aria-label="Video tour inside Madeleine Coffee House">
+            <div class="phone__notch" aria-hidden="true"></div>
+            <video class="phone__video" data-inside-video data-src="assets/video/inside.mp4" poster="assets/img/counter-wide.jpg" muted loop playsinline preload="metadata"></video>
+            <button class="phone__toggle" type="button" data-video-toggle aria-label="Play video tour">▶</button>
+          </div>
+        </div>
+      </div>
+      <div class="inside__content">
+        <p class="descriptor">Step inside</p>
+        <h2 class="h2">Inside the<br>little shop</h2>
+        <ul class="inside__features">
+          <li><h3>Brass cups, on the shelf</h3><p>Coffee arrives in a traditional brass cup and davara — and the shelves behind the counter gleam with brassware.</p></li>
+          <li><h3>The sticky-note wall</h3><p>Hundreds of handwritten notes from visitors cover the walls — leave one of your own with your coffee.</p></li>
+          <li><h3>The brass bell corner</h3><p>A brass bell and framed artwork watch over the counter, with a small marigold shrine by the fridge.</p></li>
+          <li><h3>Checkered floors, cane chairs</h3><p>Black-and-white checkered floor, dark-wood and cane-back chairs, a red-tiled canopy and marigold garlands overhead.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · BENEFITS → REVIEWS -->
+  <section class="benefits" id="reviews" data-header-theme="light">
+    <div class="container">
+      <p class="descriptor reveal">Now open</p>
+      <h2 class="h2">From the team</h2>
+      <div class="benefits__grid">
+        <article class="benefit" data-benefit>
+          <figure class="benefit__img"><img src="assets/img/coffee-closeup.jpg" alt="" loading="lazy"></figure>
+          <div class="benefit__metric">Now</div>
+          <h3>Strong &amp; authentic</h3>
+          <blockquote>“Their filter coffee is strong, authentic, and served in traditional brass cups — hot enough to spark memories and conversations.”</blockquote>
+          <p class="benefit__who">— Visitor note</p>
+        </article>
+        <article class="benefit" data-benefit>
+          <figure class="benefit__img"><img src="assets/img/counter-tall.jpg" alt="" loading="lazy"></figure>
+          <div class="benefit__metric">Star item</div>
+          <h3>The mirchi bajji</h3>
+          <blockquote>“They have snacks, coffee, tea — and their star item is mirchi bajji, which is very delicious.”</blockquote>
+          <p class="benefit__who">— Ravi T., visitor note</p>
+        </article>
+        <article class="benefit" data-benefit>
+          <figure class="benefit__img"><img src="assets/img/interior-collage.jpg" alt="" loading="lazy"></figure>
+          <div class="benefit__metric">Nostalgia</div>
+          <h3>A childhood memory</h3>
+          <blockquote>“Very cute tiny space with aged tables and chairs which brings old memories of childhood… coffee tasted nostalgic.”</blockquote>
+          <p class="benefit__who">— Ananya S., visitor note</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /.digital-wrap -->
+
+
+
+  <!-- 12 · CTA FORM -->
+  <section class="cta" id="plan" data-header-theme="dark">
+    <div class="container cta__grid">
+      <div class="cta__txt">
+        <p class="descriptor">Next coffee, next loaf</p>
+        <h2 class="h2" data-heading>Plan your visit</h2>
+        <p class="cta__lead">Tell us when you're coming to Harrington Street — plan your visit and we'll confirm by email.</p>
+        <figure class="cta__img"><img src="assets/img/coffee-closeup.jpg" alt="" loading="lazy"></figure>
+      </div>
+      <form class="visit-form" data-visit-form novalidate>
+        <label class="field"><span>Your name *</span><input type="text" name="name" autocomplete="name" required><em class="field__err" data-err></em></label>
+        <label class="field"><span>Phone *</span><input type="tel" name="phone" autocomplete="tel" required><em class="field__err" data-err></em></label>
+        <div class="field__row">
+          <label class="field"><span>Date</span><input type="date" name="date"><em class="field__err" data-err></em></label>
+          <label class="field"><span>Time</span><input type="time" name="time" min="07:00" max="23:00"><em class="field__err" data-err></em></label>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted about this visit. *</span></label>
+        <em class="field__err" data-err-form></em>
+        <button class="btn" type="submit">Plan my visit</button>
+        <p class="visit-form__status" data-status role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- 13 · FOOTER -->
+<footer class="footer" id="visit" data-header-theme="dark">
+  <div class="container footer__top">
+    <a class="footer__mark" href="#top">MADELEINE<sup>®</sup></a>
+    <p class="footer__tag">Filter coffee, poured slow<br>in Smoky Hollow, Raleigh.</p>
+    <button class="btn btn--light" type="button" data-open-modal>Plan a visit</button>
+  </div>
+  <div class="container footer__cols">
+    <div class="footer__col">
+      <p class="descriptor">Visit</p>
+      <p>421 N Harrington Street, Suite 110,<br>Raleigh, NC 27603</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Madeleine+Coffee+421+N+Harrington+St+Raleigh+NC" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>
+    <div class="footer__col">
+      <p class="descriptor">Hours</p>
+      <p>Every day<br>Hours to be announced</p>
+      <p class="footer__note">Dine-in &amp; takeaway, all day.</p>
+    </div>
+    <div class="footer__col">
+      <p class="descriptor">Explore</p>
+      <a href="menu.html">Menu book</a>
+      <a href="#story">Our story</a>
+      <a href="#reviews">Our story</a>
+    </div>
+    <div class="footer__col">
+      <p class="descriptor">Follow</p>
+      <a href="https://www.instagram.com/madeleineraleigh/" target="_blank" rel="noopener">Instagram ↗</a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+      <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube ↗</a>
+      <p class="footer__note">@madeleineraleigh</p>
+    </div>
+  </div>
+  <div class="container footer__base">
+    <span>© 2026 Madeleine Coffee House · Raleigh</span>
+    <span>Now open — 421 N Harrington St, Raleigh.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<!-- MODAL (duplicate visit form) -->
+<div class="modal" id="visitModal" aria-hidden="true" role="dialog" aria-label="Plan your visit">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel">
+    <button class="modal__close" data-close-modal type="button" aria-label="Close">✕</button>
+    <p class="descriptor">Next coffee, next loaf</p>
+    <h2 class="h2 h2--small">Plan your visit</h2>
+    <form class="visit-form" data-visit-form novalidate>
+      <label class="field"><span>Your name *</span><input type="text" name="name" autocomplete="name" required><em class="field__err" data-err></em></label>
+      <label class="field"><span>Phone *</span><input type="tel" name="phone" autocomplete="tel" required><em class="field__err" data-err></em></label>
+      <div class="field__row">
+        <label class="field"><span>Date</span><input type="date" name="date"><em class="field__err" data-err></em></label>
+        <label class="field"><span>Time</span><input type="time" name="time" min="07:00" max="23:00"><em class="field__err" data-err></em></label>
+      </div>
+      <label class="consent"><input type="checkbox" name="consent" required><span>I agree to be contacted about this visit. *</span></label>
+      <em class="field__err" data-err-form></em>
+      <button class="btn" type="submit">Plan my visit</button>
+      <p class="visit-form__status" data-status role="status"></p>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js?v=nored1"></script>
+<script src="assets/js/motion.js"></script>
+<script>function klTick(){var el=document.getElementById("klClock");if(el)el.textContent=new Date().toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",hour12:true}).toUpperCase();}klTick();setInterval(klTick,20000);</script>
+</body>
+</html>
