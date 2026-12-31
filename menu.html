@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Coffee + Bread, the book — Madeleine</title>
+<meta name="description" content="Madeleine Coffee + Bread menu and visit requests, Raleigh."><meta property="og:title" content="Coffee + Bread, the book — Madeleine">
+<meta property="og:description" content="Madeleine Coffee + Bread menu and visit requests, Raleigh."><meta property="og:type" content="website">
+<meta property="og:image" content="assets/madeleine-1.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>:root{--bg:#f7f0e3;--panel:#efe4d0;--ink:#3b2417;--line:#ddcdb2;--accent:#7a4a26;--accent2:#96602f;--onaccent:#fff8ec}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;min-height:100svh}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1}
+a{color:inherit}img{display:block;max-width:100%}
+.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.12rem;text-decoration:none}
+.bar nav{display:flex;gap:14px;align-items:center}.bar .btn{white-space:nowrap}.bar .name{white-space:nowrap}.bar nav a{text-decoration:none;font-weight:600;font-size:.92rem}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);border:0;cursor:pointer;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;font-family:inherit;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.bar .btn{padding:10px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 22px 72px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:10px}
+h1{font-size:clamp(2.3rem,8vw,4rem);margin-bottom:12px}h2{font-size:clamp(1.7rem,5vw,2.5rem)}
+.sub{opacity:.78;max-width:620px}
+footer{padding:36px 22px;text-align:center;border-top:1px solid var(--line)}footer p{opacity:.72;font-size:.9rem}
+
+.stage{position:relative;height:min(64svh,580px);border-radius:22px;overflow:hidden;background:radial-gradient(120% 120% at 50% 0%,var(--panel),var(--bg));border:1px solid var(--line);touch-action:pan-y}
+.stage canvas{display:block}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.controls .btn{padding:11px 22px}.hint{text-align:center;opacity:.65;font-size:.88rem;margin-top:10px}
+.pageno{font-family:Fraunces,Georgia,serif;font-size:1.05rem}
+</style></head><body>
+<header class="bar"><a class="name" href="index.html">Madeleine</a>
+<nav><a href="menu.html">Menu</a><a class="btn" href="book.html">Visit Us</a></nav></header>
+<div class="wrap"><div class="kicker">Menu</div><h1>Coffee + Bread, the book</h1>
+<p class="sub">Coffee, bread and pastries — turn the pages. Prices join the book when the menu is published.</p><div style="height:22px"></div>
+<div class="stage" id="stage"></div>
+<div class="controls"><button class="btn" id="prev">← Previous</button><div class="pageno" id="pageno">Cover</div>
+<button class="btn" id="next">Next →</button></div>
+<p class="hint">Tap the right side to turn the page, drag to flip. <a href="book.html"><b>Visit Us</b></a></p>
+<p class="sub" style="margin-top:18px">Full menu and prices at the counter — follow @madeleineraleigh for the day's bakes.</p></div>
+<footer><div class="serif" style="font-size:1.4rem">Madeleine</div><p>421 N Harrington St, Raleigh, NC</p>
+<p><a href="https://www.instagram.com/madeleineraleigh/">@madeleineraleigh</a></p></footer>
+<script></script><script src="assets/three.min.js"></script><script>
+const PAGES=[{"title": "Coffee", "items": [["Espresso & Filter Coffee", "world-class coffee, brewed with care", "$ \u2014"], ["Matcha", "mini-caf\u00e9 favourites", "$ \u2014"]], "foot": ""}, {"title": "Bread", "items": [["Cold-Fermented Nordic Loaves", "baked in-house daily", "$ \u2014"], ["Tartines", "on our own bread", "$ \u2014"]], "foot": ""}, {"title": "Pastries & Kitchen", "items": [["Laminated Pastries", "Aliesha's pastry program", "$ \u2014"], ["Brunch & Lunch Plates", "all-day menu", "$ \u2014"], ["Breakfast Burrito", "the one Raleigh waited for", "$ \u2014"]], "foot": ""}, {"title": "Visit", "items": [["421 N Harrington St", "Suite 110, Raleigh NC", ""], ["Email", "contact@madeleinecoffee.com", ""], ["Instagram", "@madeleineraleigh", ""]], "foot": "Now open"}], COVER={"name": "Madeleine", "eyebrow": "Coffee + Bread", "sub": "a slice of sensory adventure", "cover": "#3b2417", "coverInk": "#f7f0e3", "paper": "#fbf5e8", "ink": "#3b2417", "muted": "#9a7c5f", "accent": "#96602f", "line": "#e2d2b4", "end": "See you in Smoky Hollow"};
+const stage=document.getElementById('stage');
+const scene=new THREE.Scene();
+const cam=new THREE.PerspectiveCamera(38,1,.1,100);cam.position.set(0,1.15,7.4);cam.lookAt(0,0,0);
+const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+stage.appendChild(ren.domElement);
+scene.add(new THREE.AmbientLight(0xffffff,.95));
+const key=new THREE.DirectionalLight(0xfff2dd,1.1);key.position.set(3,5,6);scene.add(key);
+function tex(draw){const c=document.createElement('canvas');c.width=760;c.height=1040;draw(c.getContext('2d'),760,1040);
+ const t=new THREE.CanvasTexture(c);t.anisotropy=8;t.colorSpace=THREE.SRGBColorSpace;return t}
+function pageTex(p,side){return tex((x,w,h)=>{x.fillStyle=COVER.paper;x.fillRect(0,0,w,h);
+ x.strokeStyle=COVER.line;x.lineWidth=3;x.strokeRect(34,34,w-68,h-68);
+ x.fillStyle=COVER.ink;x.textAlign='center';
+ x.font='600 30px Georgia';x.fillText(COVER.name.toUpperCase(),w/2,104);
+ x.font='italic 26px Georgia';x.fillStyle=COVER.accent;x.fillText(p.title,w/2,168);
+ let y=248;x.textAlign='left';
+ for(const [n,d,pr] of p.items){x.fillStyle=COVER.ink;x.font='600 31px Georgia';
+  const name=n.length>26?n.slice(0,25)+'…':n;x.fillText(name,70,y);
+  x.textAlign='right';x.fillStyle=COVER.accent;x.fillText(pr,w-70,y);x.textAlign='left';
+  if(d){x.fillStyle=COVER.muted;x.font='italic 24px Georgia';x.fillText(d.length>38?d.slice(0,37)+'…':d,70,y+36);y+=44}
+  y+=62}
+ x.textAlign='center';x.fillStyle=COVER.muted;x.font='24px Georgia';x.fillText(p.foot||'',w/2,h-72)})}
+function coverTex(){return tex((x,w,h)=>{x.fillStyle=COVER.cover;x.fillRect(0,0,w,h);
+ x.strokeStyle=COVER.accent;x.lineWidth=4;x.strokeRect(40,40,w-80,h-80);
+ x.fillStyle=COVER.coverInk;x.textAlign='center';
+ x.font='600 34px Georgia';x.fillText(COVER.eyebrow.toUpperCase(),w/2,300);
+ x.font='500 92px Georgia';const words=COVER.name.split(' ');let y=430;
+ for(const wd of words){x.fillText(wd,w/2,y);y+=104}
+ x.font='italic 34px Georgia';x.fillStyle=COVER.accent;x.fillText(COVER.sub,w/2,y+40);
+ x.font='26px Georgia';x.fillStyle=COVER.coverInk;x.fillText('Tap to open',w/2,h-110)})}
+const W=2.35,H=3.22;
+const book=new THREE.Group();scene.add(book);
+// page block (thickness) + back cover
+const block=new THREE.Mesh(new THREE.BoxGeometry(W-.04,H-.08,.16),
+ new THREE.MeshBasicMaterial({color:new THREE.Color(COVER.paper)}));
+block.position.set(W/2,0,-.1);book.add(block);
+const back=new THREE.Mesh(new THREE.BoxGeometry(W+.08,H+.08,.05),
+ new THREE.MeshBasicMaterial({color:new THREE.Color(COVER.cover)}));
+back.position.set(W/2,0,-.2);book.add(back);
+// sheets: sheet0 = cover(front)/page0(back), then pairs
+const sheets=[];
+function sheet(front,backT,z){const g=new THREE.Group();g.position.set(0,0,z);
+ const geo=new THREE.PlaneGeometry(W,H);geo.translate(W/2,0,0);
+ const f=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:front,side:THREE.FrontSide}));
+ const b=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:backT,side:THREE.BackSide}));
+ g.add(f,b);book.add(g);sheets.push(g);return g}
+const total=PAGES.length;
+sheet(coverTex(),pageTex(PAGES[0]),.06);
+for(let i=1;i<total;i+=2){sheet(pageTex(PAGES[i]),pageTex(PAGES[i+1]||{title:'',items:[],foot:COVER.end}),.06-i*.012)}
+let cur=0,target=0; // sheets flipped
+const label=document.getElementById('pageno');
+function updateLabel(){label.textContent=cur===0?'Cover':('Spread '+cur+' of '+sheets.length)}
+function flip(dir){cur=Math.max(0,Math.min(sheets.length,cur+dir));updateLabel()}
+document.getElementById('next').onclick=()=>flip(1);
+document.getElementById('prev').onclick=()=>flip(-1);
+let dragX=null;
+stage.addEventListener('pointerdown',e=>dragX=e.clientX);
+stage.addEventListener('pointerup',e=>{if(dragX===null)return;const dx=e.clientX-dragX;dragX=null;
+ if(Math.abs(dx)>40)flip(dx<0?1:-1);else{const r=stage.getBoundingClientRect();flip(e.clientX-r.left>r.width/2?1:-1)}});
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;ren.setSize(w,h);cam.aspect=w/h;
+ cam.position.z=w<560?11.5:8.6;cam.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();updateLabel();
+let t0=performance.now();
+(function loop(now){requestAnimationFrame(loop);const t=(now-t0)/1000;
+ book.rotation.y=Math.sin(t*.5)*.05;book.position.x+=(((cur===0?-W/2:0))-book.position.x)*.07;book.position.y=Math.sin(t*.9)*.045;
+ sheets.forEach((s,i)=>{const goal=i<cur?-Math.PI:0;s.rotation.y+=(goal-s.rotation.y)*.085;
+  s.position.z=.06-i*.012+(i<cur?i*.012:0)});
+ ren.render(scene,cam)})(t0);
+</script></body></html>
